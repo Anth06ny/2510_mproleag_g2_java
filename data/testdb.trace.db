@@ -1,0 +1,10 @@
+2025-10-29 16:09:24.400461+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "STUDENTS" non trouvée
+Table "STUDENTS" not found; SQL statement:
+INSERT INTO students (date, city,  temp, wind)
+VALUES (?, ?, ?, ?) [42102-224]
+2025-10-29 16:09:54.785332+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "WEATHER" non trouvée
+Table "WEATHER" not found; SQL statement:
+INSERT INTO weather (date, city,  temp, wind)
+VALUES (?, ?, ?, ?) [42102-224]

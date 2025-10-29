@@ -1,0 +1,1 @@
+rootProject.name = "2510_mproleag_g2_java"
